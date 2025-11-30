@@ -1,0 +1,14 @@
+C:\Users\USER\Desktop\sweet10Sharp\Git\obj\Debug\net10.0\Git.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\sweet10Sharp\Git\obj\Debug\net10.0\Git.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\sweet10Sharp\Git\obj\Debug\net10.0\Git.AssemblyInfo.cs
+C:\Users\USER\Desktop\sweet10Sharp\Git\obj\Debug\net10.0\Git.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\sweet10Sharp\Git\bin\Debug\net10.0\Git.exe
+C:\Users\USER\Desktop\sweet10Sharp\Git\bin\Debug\net10.0\Git.deps.json
+C:\Users\USER\Desktop\sweet10Sharp\Git\bin\Debug\net10.0\Git.runtimeconfig.json
+C:\Users\USER\Desktop\sweet10Sharp\Git\bin\Debug\net10.0\Git.dll
+C:\Users\USER\Desktop\sweet10Sharp\Git\bin\Debug\net10.0\Git.pdb
+C:\Users\USER\Desktop\sweet10Sharp\Git\obj\Debug\net10.0\Git.dll
+C:\Users\USER\Desktop\sweet10Sharp\Git\obj\Debug\net10.0\refint\Git.dll
+C:\Users\USER\Desktop\sweet10Sharp\Git\obj\Debug\net10.0\Git.pdb
+C:\Users\USER\Desktop\sweet10Sharp\Git\obj\Debug\net10.0\Git.genruntimeconfig.cache
+C:\Users\USER\Desktop\sweet10Sharp\Git\obj\Debug\net10.0\ref\Git.dll
